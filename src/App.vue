@@ -71,6 +71,7 @@
 
 <script setup lang="ts">
 const ciProofTypeError: number = "intentional failure";
+const ciProofTypeError: number = "intentional failure";
 import { useAuthStore } from './store/auth'
 
 const auth = useAuthStore()
