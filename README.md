@@ -1,5 +1,16 @@
-# Vue 3 + TypeScript + Vite
+Репозиторій: [mariexssin/wishlist-ui](https://github.com/mariexssin/wishlist-ui)
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Тестовий pull request: `Proof/UI required check #2` (`proof/ui-required-check` → `main`).
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+## 1. Перевірка провалилася, злиття заблоковане
+
+Перевірка UI CI завершилася помилкою, а GitHub заблокував злиття pull request.
+
+![Pull request із невдалою обов’язковою перевіркою UI CI та заблокованим злиттям](assets/ui-pr-failed.jpg)
+
+
+## 2. Pull request після виправлення
+
+Після виправлення обов’язкова перевірка UI CI пройшла, і GitHub дозволив злиття.
+
+![Pull request після виправлення: перевірка пройшла, злиття доступне](assets/ui-pr-passed.jpg)
